@@ -14,6 +14,18 @@
 
 ---
 
+## My Relevant Experiences
+
+| Organization | Role | What I Worked On |
+|:---|:---|:---|
+| ✈️ **Boeing** | Software Engineering & Analytics Intern | Internal web tools, forecasting automation, and avionics testing |
+| 🤖 **Uber AI Solutions** | Machine Learning Data Trainer | Dataset validation, data quality, and ML training support |
+| 🎓 **University of North Texas** | Applied ML Researcher | Neural text-to-speech, Unreal Engine, and AI inference pipelines |
+| 🛠️ **Texas Convergent** | Build Team Software Engineer | Full-stack development and intelligent inventory systems |
+| 📊 **Technology Consulting Group** | Consulting Fellow | Data analytics, market research, and technology strategy |
+
+---
+
 <div align="center">
 
 ### Languages
@@ -59,19 +71,8 @@
 
 </div>
 
----
 
-## My Relevant Experiences
 
-| Organization | Role | What I Worked On |
-|:---|:---|:---|
-| ✈️ **Boeing** | Software Engineering & Analytics Intern | Internal web tools, forecasting automation, and avionics testing |
-| 🤖 **Uber AI Solutions** | Machine Learning Data Trainer | Dataset validation, data quality, and ML training support |
-| 🎓 **University of North Texas** | Applied ML Researcher | Neural text-to-speech, Unreal Engine, and AI inference pipelines |
-| 🛠️ **Texas Convergent** | Build Team Software Engineer | Full-stack development and intelligent inventory systems |
-| 📊 **Technology Consulting Group** | Consulting Fellow | Data analytics, market research, and technology strategy |
-
----
 
 ## 🤝 Let's Connect
 
