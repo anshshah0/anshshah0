@@ -8,7 +8,7 @@
 **Informatics + Data Science @ The University of Texas at Austin 🤘**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anshshah0/)
-[![Email](https://img.shields.io/badge/Email-Say_Hello-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:anshshah@utexas.edu)
+[![Email](https://img.shields.io/badge/Email-Email_Me-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:anshshah@utexas.edu)
 [![GitHub](https://img.shields.io/badge/GitHub-anshshah0-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/anshshah0)
 
 </div>
