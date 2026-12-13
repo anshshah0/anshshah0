@@ -5,85 +5,14 @@
 
 ### Software Engineering × AI/ML × Data Science
 
-**Informatics + Data Science @ The University of Texas at Austin 🤘**
+**Informatics & Data Science @ The University of Texas at Austin 🤘**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anshshah0/)
 [![Email](https://img.shields.io/badge/Email-Email_Me-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:anshshah@utexas.edu)
-[![GitHub](https://img.shields.io/badge/GitHub-anshshah0-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/anshshah0)
 
 </div>
 
 ---
-
-## 👨‍💻 A Little About Me
-
-I'm an Informatics student at **UT Austin**, specializing in **Human-Centered Data Science**, with interests spanning software engineering, artificial intelligence, product development, and technology consulting.
-
-I enjoy working across the stack, whether that's building AI-powered developer tools, integrating machine learning into interactive environments, or designing products that solve everyday problems.
-
-My experience includes software engineering and analytics at **Boeing**, machine learning data work with **Uber AI Solutions**, and applied ML research at the **University of North Texas**.
-
-Outside of building, you'll probably find me at the gym, playing basketball, exploring Austin's food scene, or thinking about my next project.
-
----
-
-## 🚀 Things I've Built
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🧠 AI Codebase Intelligence
-
-**An AI-powered platform for understanding codebases.**
-
-Built a full-stack developer tool that ingests GitHub repositories, indexes code using embeddings and vector search, and retrieves relevant files to assist with debugging and issue triage.
-
-`Python` `Next.js` `PostgreSQL` `pgvector` `OpenAI API`
-
-</td>
-<td width="50%" valign="top">
-
-### 🥬 ShelfLife
-
-**Making shared kitchens a little smarter.**
-
-Building an intelligent pantry management application that uses receipt scanning, inventory tracking, and expiration monitoring to reduce household food waste.
-
-`React Native` `Supabase` `PostgreSQL` `MySQL` `Google Cloud OCR`
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-### 🔊 Real-Time Neural TTS
-
-**Giving interactive environments a voice.**
-
-Engineered a modular text-to-speech pipeline that integrates neural speech generation with Unreal Engine for real-time dialogue in research simulations.
-
-`Python` `SpeechT5` `Hugging Face` `Unreal Engine 5.3` `REST APIs`
-
-</td>
-<td width="50%" valign="top">
-
-### 📈 Investology
-
-**Financial literacy but  interactive.**
-
-Developed a native iOS financial education application featuring interactive lessons, gamified progression, and simulated investing experiences.
-
-`Swift` `SwiftUI` `Xcode` `iOS`
-
-</td>
-</tr>
-</table>
-
----
-
-## 🛠️ My Technical Toolkit
 
 <div align="center">
 
@@ -132,7 +61,7 @@ Developed a native iOS financial education application featuring interactive les
 
 ---
 
-## 💼 Where I've Worked & Learned
+## My Relevant Experiences
 
 | Organization | Role | What I Worked On |
 |:---|:---|:---|
